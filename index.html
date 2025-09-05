@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sports Person Portfolio</title>
+
+  <style>
+
+    /* General Styles */
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background-color: #e0f7f9;
+
+      color: #03363d;
+
+    }
+
+    /* Navigation */
+
+    header {
+
+      background-color: #40e0d0;
+
+      padding: 15px 0;
+
+    }
+
+    nav ul {
+
+      display: flex;
+
+      justify-content: center;
+
+      list-style: none;
+
+      padding: 0;
+
+      margin: 0;
+
+    }
+
+    nav ul li {
+
+      margin: 0 15px;
+
+    }
+
+    nav ul li a {
+
+      text-decoration: none;
+
+      color: white;
+
+      font-weight: bold;
+
+      transition: color 0.3s;
+
+    }
+
+    nav ul li a:hover {
+
+      color: #002f33;
+
+    }
+
+    /* Sections */
+
+    section {
+
+      padding: 50px;
+
+      text-align: center;
+
+    }
+
+    #profile img {
+
+      width: 150px;
+
+      height: 150px;
+
+      border-radius: 50%;
+
+      border: 5px solid #40e0d0;
+
+    }
+
+    #profile h1 {
+
+      margin: 15px 0 5px;
+
+      font-size: 28px;
+
+    }
+
+    #profile p {
+
+      font-size: 18px;
+
+      color: #006064;
+
+    }
+
+    /* Achievements List */
+
+    #achievements ul {
+
+      list-style: none;
+
+      padding: 0;
+
+    }
+
+    #achievements li {
+
+      background: #b2f2f7;
+
+      margin: 10px auto;
+
+      padding: 12px;
+
+      border-radius: 10px;
+
+      width: 60%;
+
+      transition: transform 0.3s;
+
+    }
+
+    #achievements li:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    /* Footer */
+
+    footer {
+
+      background-color: #40e0d0;
+
+      text-align: center;
+
+      padding: 15px;
+
+      color: white;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Navigation -->
+
+  <header>
+
+    <nav>
+
+      <ul>
+
+        <li><a href="#profile">Profile</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#studies">Studies</a></li>
+
+        <li><a href="#achievements">Achievements</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+      </ul>
+
+    </nav>
+
+  </header>
+
+  <!-- Profile Section -->
+
+  <section id="profile">
+
+    <img src="profile.jpeg" alt="Profile Photo">
+
+    <h1>Priya Dharshini.K</h1>
+
+    <p>Professional Athlete | National Level Player</p>
+
+  </section>
+
+  <!-- About Section -->
+
+  <section id="about">
+
+    <h2>About</h2>
+
+    <p>
+
+      I am a passionate sports person dedicated to athletics and fitness. 
+
+      I have represented my state and country in various championships and strive to inspire others through sports.
+
+    </p>
+
+  </section>
+
+  <!-- Studies Section -->
+
+  <section id="studies">
+
+    <h2>Studies</h2>
+
+    <p>Bachelor’s Degree in Physical Education, Sports University</p>
+
+    <p>Certified in Sports Science & Nutrition</p>
+
+  </section>
+
+  <!-- Achievements Section -->
+
+  <section id="achievements">
+
+    <h2>Achievements</h2>
+
+    <ul>
+
+      <li>🏆 Gold Medal - National Athletics Championship 2022</li>
+
+      <li>🥈 Silver Medal - State Level Marathon 2021</li>
+
+      <li>🎖️ Represented Country in Asian Games 2020</li>
+
+      <li>🌟 Awarded “Best Athlete of the Year” by Sports University</li>
+
+    </ul>
+
+  </section>
+
+  <!-- Contact Section -->
+
+  <section id="contact">
+
+    <h2>Contact</h2>
+
+    <p>Email: kPriyadharshinid529@gmail.com</p>
+
+    <p>Phone: +91 73582 26160</p>
+
+    <p>Location: Tamilnadu, India</p>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 PRIYA DHARSHINI | Sports Portfolio- All rights received </p>
+
+  </footer>
+
+  <script>
+
+    // Smooth scrolling for navigation
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+
+      anchor.addEventListener("click", function(e) {
+
+        e.preventDefault();
+
+        document.querySelector(this.getAttribute("href"))
+
+          .scrollIntoView({ behavior: "smooth" });
+
+      });
+
+    });
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
